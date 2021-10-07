@@ -1,0 +1,10 @@
+## Resources
+
+### Research based
+* [Digital proxemics research paper]()
+
+### Development based
+* [Mozilla Hubs Development github](https://github.com/mozilla/hubs)
+
+### Misc
+*
