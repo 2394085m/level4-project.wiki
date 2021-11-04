@@ -5,6 +5,7 @@
 
 ### Development based
 * [Mozilla Hubs Development github](https://github.com/mozilla/hubs)
+* [Documentation](https://github.com/MozillaReality/hubs-docs)
 
 ### Misc
 *
