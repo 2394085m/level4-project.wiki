@@ -1,3 +1,4 @@
 ### Notes
 
 * Avatars can be changed using the bones in their skeleton, originally used to cause avatars bones to expand when speaking. Could maybe be used for facial expressions?
+* Shape keys can be used to move things on an axis potential for basic facial expressions at the least. So far all of the inputs use audio to change; Should keep this in mind for the facial expression streaming might need to convert smiles to high audio level and frowns as low audio level.
