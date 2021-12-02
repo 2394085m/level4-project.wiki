@@ -1,9 +1,11 @@
-** Upload selfie to readyplayer.me
+### Creation of player model
 
-** Download Hubs blender extender and enable in blender extensions
+* Upload selfie to readyplayer.me
 
-** Select the head from the avatar root and scroll down to the Hubs section
+* Download Hubs blender extender and enable in blender extensions
 
-** Select Morph audio feedback and type in the shape key you want to apply to it
+* Select the head from the avatar root and scroll down to the Hubs section
 
-** Export model as glt making sure to include hubs extension on the export settings
+* Select Morph audio feedback and type in the shape key you want to apply to it
+
+* Export model as glt making sure to include hubs extension on the export settings
