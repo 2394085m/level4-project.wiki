@@ -2,7 +2,7 @@
 
 * Upload selfie to readyplayer.me
 
-* Download Hubs blender extender and enable in blender extensions
+* Download [Hubs blender extender](https://github.com/MozillaReality/hubs-blender-exporter) and enable in blender extensions
 
 * Select the head from the avatar root and scroll down to the Hubs section
 
