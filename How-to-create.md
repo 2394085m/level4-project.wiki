@@ -9,3 +9,10 @@
 * Select Morph audio feedback and type in the shape key you want to apply to it
 
 * Export model as glt making sure to include hubs extension on the export settings
+
+### Setting up server locally
+
+* using linux ubunutu clone the mozilla/hubs and mozilla/reticulum repos
+
+* Follow the quick start instructions in both to get them running
+
