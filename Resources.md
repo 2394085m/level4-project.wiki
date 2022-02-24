@@ -6,6 +6,6 @@
 ### Development based
 * [Mozilla Hubs Development github](https://github.com/mozilla/hubs)
 * [Documentation](https://github.com/MozillaReality/hubs-docs)
-* (https://github.com/tensorflow/tfjs-models)[facemesh/face-landmarks-detection]
+* [facemesh/face-landmarks-detection](https://github.com/tensorflow/tfjs-models)[facemesh/face-landmarks-detection]
 ### Misc
 *
