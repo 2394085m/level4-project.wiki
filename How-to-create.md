@@ -12,7 +12,12 @@
 
 ### Setting up server locally
 
-* using linux ubunutu clone the mozilla/hubs and mozilla/reticulum repos
+* copy the hubs repo
+* install node.js and npm
+* go in the root of the hubs directory
+* npm ci to install dependencies 
+* npm run dev to launch local version
+* visit https://hubs.local:8080/ once npm run dev has compiled successfully (may need to edit .env/hosts to include hubs.local)
+* if and error occurs in loading the scene then go to console find the link requiring the SSL certificate, open in another tab, then click accept and proceed.
 
-* Follow the quick start instructions in both to get them running
 
